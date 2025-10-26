@@ -56,7 +56,8 @@ npm run dev
 
 
 ### ฟอร์มรีวิว
-<img width="1920" height="1032" alt="image" src="https://github.com/user-attachments/assets/f226cf5a-bf3c-4ee5-8b3a-1047df45a1f2" />
+<img width="927" height="538" alt="image" src="https://github.com/user-attachments/assets/ffc4f57a-1a5e-4443-bc76-3a6749baa334" />
+
 
 
 ## ผู้พัฒนา
